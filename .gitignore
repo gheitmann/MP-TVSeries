@@ -1,10 +1,9 @@
-/MP-TVSeries/Online Parsing Classes/Credentials.cs
-/MP-TVSeries/bin
-/MP-TVSeries/obj
-/.vs
-/ConfigLauncher/bin/
-/MP-TVSeries/MP-TVSeries.csproj.user
-/Transifex/.tx/config
-/Transifex/pull.log
-/MPEI/Release/*.mpe1
-/ConfigLauncher/obj/
+_incoming/*.zip
+*.log
+*.csv
+*.suo
+*.user
+.vs/
+packaging/indexed.xml
+packaging/OnlineLinks/
+obj/

@@ -120,10 +120,9 @@
     <None Include="app.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\MP-TVSeries\MP-TVSeries.csproj">
-      <Project>{A983AA7A-DE3C-4587-9416-22373A35B721}</Project>
-      <Name>MP-TVSeries</Name>
-    </ProjectReference>
+    <Reference Include="MP-TVSeries">
+      <HintPath>..\build\x64\MP-TVSeries.dll</HintPath>
+    </Reference>
   </ItemGroup>
   <Import Project="$(MSBuildBinPath)\Microsoft.CSHARP.Targets" />
   <ProjectExtensions>
