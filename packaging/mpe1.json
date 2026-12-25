@@ -1,0 +1,247 @@
+{
+  "name": "MP-TVSeries",
+  "id": "5e2777c3-966c-407f-b5a9-e51205b70b3e",
+  "version": [
+    4,
+    6,
+    0,
+    0
+  ],
+  "author": "ltfearme",
+  "homepage": "https://github.com/damienhaynes/mptvseries",
+  "forum_page": "https://forum.team-mediaportal.com/forums/my-tvseries.162/",
+  "description": "MP-TVSeries is a popular TV Series plug-in for MediaPortal. It focuses on managing the user's TV Series library with minimal user interaction, allowing for a more user friendly and ease of use experience. The MP-TVSeries plugin will scan your hard drive (including network and removable drives) for video files, it then analyzes them by their path structures to determine if they are TV Shows. If the file(s) are recognized then the plugin will go online and retrieve information about them. You can then browse, manage and play your episodes from inside MediaPortal in a nice graphical layout.",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/MP-TVSeries.dll",
+      "dest": "%Plugins%\\Windows\\MP-TVSeries.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/MP-TVSeries-Configuration.exe",
+      "dest": "%Base%\\MP-TVSeries-Configuration.exe",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/cs.xml",
+      "dest": "%Language%\\MP-TVSeries\\cs.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/da.xml",
+      "dest": "%Language%\\MP-TVSeries\\da.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/de.xml",
+      "dest": "%Language%\\MP-TVSeries\\de.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/el.xml",
+      "dest": "%Language%\\MP-TVSeries\\el.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/es.xml",
+      "dest": "%Language%\\MP-TVSeries\\es.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/fi.xml",
+      "dest": "%Language%\\MP-TVSeries\\fi.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/fr.xml",
+      "dest": "%Language%\\MP-TVSeries\\fr.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/he.xml",
+      "dest": "%Language%\\MP-TVSeries\\he.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/it.xml",
+      "dest": "%Language%\\MP-TVSeries\\it.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/ko.xml",
+      "dest": "%Language%\\MP-TVSeries\\ko.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/nl.xml",
+      "dest": "%Language%\\MP-TVSeries\\nl.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/no.xml",
+      "dest": "%Language%\\MP-TVSeries\\no.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/pl.xml",
+      "dest": "%Language%\\MP-TVSeries\\pl.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/pt-BR.xml",
+      "dest": "%Language%\\MP-TVSeries\\pt-BR.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/ru.xml",
+      "dest": "%Language%\\MP-TVSeries\\ru.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/sv.xml",
+      "dest": "%Language%\\MP-TVSeries\\sv.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/en-US.xml",
+      "dest": "%Language%\\MP-TVSeries\\en-US.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/pt.xml",
+      "dest": "%Language%\\MP-TVSeries\\pt.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/ca.xml",
+      "dest": "%Language%\\MP-TVSeries\\ca.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/et.xml",
+      "dest": "%Language%\\MP-TVSeries\\et.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/hi.xml",
+      "dest": "%Language%\\MP-TVSeries\\hi.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/hr.xml",
+      "dest": "%Language%\\MP-TVSeries\\hr.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/hu.xml",
+      "dest": "%Language%\\MP-TVSeries\\hu.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/id.xml",
+      "dest": "%Language%\\MP-TVSeries\\id.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/is.xml",
+      "dest": "%Language%\\MP-TVSeries\\is.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/lt.xml",
+      "dest": "%Language%\\MP-TVSeries\\lt.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/nb.xml",
+      "dest": "%Language%\\MP-TVSeries\\nb.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/sk.xml",
+      "dest": "%Language%\\MP-TVSeries\\sk.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/sl.xml",
+      "dest": "%Language%\\MP-TVSeries\\sl.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/sr.xml",
+      "dest": "%Language%\\MP-TVSeries\\sr.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/tr.xml",
+      "dest": "%Language%\\MP-TVSeries\\tr.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/uk.xml",
+      "dest": "%Language%\\MP-TVSeries\\uk.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/zh.xml",
+      "dest": "%Language%\\MP-TVSeries\\zh.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/ku.xml",
+      "dest": "%Language%\\MP-TVSeries\\ku.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/vi.xml",
+      "dest": "%Language%\\MP-TVSeries\\vi.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/bg.xml",
+      "dest": "%Language%\\MP-TVSeries\\bg.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/ro.xml",
+      "dest": "%Language%\\MP-TVSeries\\ro.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/ar.xml",
+      "dest": "%Language%\\MP-TVSeries\\ar.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/sq.xml",
+      "dest": "%Language%\\MP-TVSeries\\sq.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/Forums.url",
+      "dest": "%Config%\\MP-TVSeries\\Web\\Forums.url",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/Home.url",
+      "dest": "%Config%\\MP-TVSeries\\Web\\Home.url",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/Issues.url",
+      "dest": "%Config%\\MP-TVSeries\\Web\\Issues.url",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/Updates.url",
+      "dest": "%Config%\\MP-TVSeries\\Web\\Updates.url",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/Wiki.url",
+      "dest": "%Config%\\MP-TVSeries\\Web\\Wiki.url",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}

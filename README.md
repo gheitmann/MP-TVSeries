@@ -14,16 +14,16 @@ upstream `damienhaynes/mptvseries` master (commit `909c5e6`, "MP-TVSeries 4.5.1.
 
 | Item | Value |
 |---|---|
-| Version | **4.5.1.999** (upstream master 4.5.1.764; last GitHub release was 4.3.6 of Jan 2020) |
-| Package | `dist/MP-TVSeries-4.5.1.999-MP139.mpe1` - 153 payload files, 4.96 MB |
+| Version | **4.6.0.0** package version (plugin binary 4.5.1.999; upstream master 4.5.1.764) |
+| Package | `dist/MP-TVSeries-4.6.0.0-MP139.mpe1` - 46 payload files |
 | Assemblies | `MP-TVSeries.dll` - AnyCPU, .NET Framework 4.7.2 |
 | Config launcher | `MP-TVSeries-Configuration.exe` - built for the port, AnyCPU (one launcher for x86 and x64) |
-| Skin files | Titan (200 files incl. media) and StreamedMP (8 files) - upstream, unchanged |
-| Languages | 78 files under `%Language%\MP-TVSeries` |
+| Skin files | None in the package: the maintained MediaPortal 1.39 skins carry the MP-TVSeries layouts and media |
+| Languages | 39 files under `%Language%\MP-TVSeries` |
 | Web links | `%Config%\MP-TVSeries\Web\*.url` (forums, home, issues, updates, wiki) |
 
 Install via MediaPortal Configuration -> *Extensions -> File -> Install package*.
-Only the Titan and StreamedMP skin files are shipped, as in the upstream installer.
+The package ships only the plugin payload; the skin layouts are part of the skin packages.
 The package requires MediaPortal 1.32.100.0 or higher (upstream dependency kept).
 
 ## Changes made for the port
@@ -56,8 +56,24 @@ _incoming/mpe/MpeIndex.exe packaging/template.xml packaging/indexed.xml
 python tools/package.py
 ```
 
+For the MediaPortal 1.39 release the package is built from `packaging/mpe1.json` with the
+generic builder instead (no `%Skin%` entries):
+
+```
+python tools/build_mpe1.py --config packaging/mpe1.json --output dist/MP-TVSeries-4.6.0.0-MP139.mpe1
+python tools/verify_mpe1.py dist/MP-TVSeries-4.6.0.0-MP139.mpe1
+```
+
+The upstream xmp2 path still packages the `skin files/` source tree and is no longer used for
+the 1.39 releases.
+
 The pre-built binaries are expected at `MP-TVSeries\bin\Release\MP-TVSeries.dll`
 and `ConfigLauncher\bin\{x86,x64}\Release\MP-TVSeries-Configuration.exe`
 (relative to `packaging\`), exactly where the upstream xmp2 looks for them.
 
 Origin, credits and licence: see `NOTICE.md`.
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.
