@@ -260,7 +260,7 @@ namespace WindowPlugins.GUITVSeries
                 }
                 catch (SystemException)
                 {
-                    MPTVSeriesLog.Write("Cast exception when trying to assign " + value + " to field " + fieldName + " in table " + m_tableName);
+                    MPTVSeriesLog.Write("Cast exception when trying to assign a value to field " + fieldName + " in table " + m_tableName);
                 }
             }
         }
