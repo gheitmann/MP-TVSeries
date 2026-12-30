@@ -494,7 +494,8 @@ namespace WindowPlugins.GUITVSeries.Online_Parsing_Classes
                     if ( !string.IsNullOrEmpty( sXmlData ) )
                     {
                         MPTVSeriesLog.Write( "*************************************", MPTVSeriesLog.LogLevel.Debug );
-                        MPTVSeriesLog.Write( sXmlData, MPTVSeriesLog.LogLevel.Debug );
+                        // Response bodies for account-scoped requests can echo the account identifier.
+                        MPTVSeriesLog.Write( "<response body redacted>", MPTVSeriesLog.LogLevel.Debug );
                         MPTVSeriesLog.Write( "*************************************", MPTVSeriesLog.LogLevel.Debug );
                         try
                         {
