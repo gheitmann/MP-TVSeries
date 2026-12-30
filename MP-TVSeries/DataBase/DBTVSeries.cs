@@ -226,7 +226,7 @@ namespace WindowPlugins.GUITVSeries
             SQLite.NET.SQLiteResultSet result;
             try
             {
-                MPTVSeriesLog.Write(string.Format("Executing SQL query. Query = '{0}'", query), MPTVSeriesLog.LogLevel.DebugSQL);
+                MPTVSeriesLog.Write("Executing SQL query", MPTVSeriesLog.LogLevel.DebugSQL);
                 lock (dbLock)
                 {
                     result = m_db.Execute(query);
@@ -236,7 +236,7 @@ namespace WindowPlugins.GUITVSeries
             }
             catch (Exception ex)
             {
-                MPTVSeriesLog.Write("SQL Execution Failed. Reason = '{0}', Query = '{1}'", ex.Message, query);
+                MPTVSeriesLog.Write("SQL Execution Failed. Reason = '{0}'", ex.Message);
                 return new SQLiteResultSet();
             }
         }
