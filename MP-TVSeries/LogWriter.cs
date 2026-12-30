@@ -257,6 +257,15 @@ namespace WindowPlugins.GUITVSeries
                     #region Hide Personal Info
                     entry = entry.Replace( DBOnlineMirror.LegacyAPIKey, "<apikey>" );
                     entry = entry.Replace( TmdbURIs.ApiKey, "<apiKey>" );
+                    // Also redact the configured online account identifier if it appears in any log message.
+                    // Wrapped in try/catch because DBOption may not be initialized during log startup.
+                    try
+                    {
+                        string accountId = DBOption.GetOptions( DBOption.cOnlineUserID );
+                        if ( !String.IsNullOrEmpty( accountId ) )
+                            entry = entry.Replace( accountId, "<accountid>" );
+                    }
+                    catch { }
                     #endregion
 
                     string sPrefix = CreatePrefix(level);
