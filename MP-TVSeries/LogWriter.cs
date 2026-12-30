@@ -105,14 +105,9 @@ namespace WindowPlugins.GUITVSeries
         #region Private Methods
         private static void API_OnDataSend( string aAddress, string aData )
         {
-            if ( !string.IsNullOrEmpty( aData ) )
-            {
-                Write( string.Format("Address: {0}, Post: {1}", aAddress, aData), LogLevel.Debug );
-            }
-            else
-            {
-                Write( string.Format("Address: {0}", aAddress), LogLevel.Debug );
-            }
+            // API request addresses and POST payloads can contain API keys or account identifiers.
+            // Log only a marker and payload size so no credentials reach the log file.
+            Write( string.Format( "API request sent (POST length: {0})", string.IsNullOrEmpty( aData ) ? 0 : aData.Length ), LogLevel.Debug );
         }
 
         private static void API_OnDataReceived( string aResponse, HttpWebResponse aWebResponse )
@@ -254,19 +249,7 @@ namespace WindowPlugins.GUITVSeries
             {
                 if (m_LogStream != null)
                 {
-                    #region Hide Personal Info
-                    entry = entry.Replace( DBOnlineMirror.LegacyAPIKey, "<apikey>" );
-                    entry = entry.Replace( TmdbURIs.ApiKey, "<apiKey>" );
-                    // Also redact the configured online account identifier if it appears in any log message.
-                    // Wrapped in try/catch because DBOption may not be initialized during log startup.
-                    try
-                    {
-                        string accountId = DBOption.GetOptions( DBOption.cOnlineUserID );
-                        if ( !String.IsNullOrEmpty( accountId ) )
-                            entry = entry.Replace( accountId, "<accountid>" );
-                    }
-                    catch { }
-                    #endregion
+                    // Request URLs, API keys and account identifiers never enter this log sink.
 
                     string sPrefix = CreatePrefix(level);
 
