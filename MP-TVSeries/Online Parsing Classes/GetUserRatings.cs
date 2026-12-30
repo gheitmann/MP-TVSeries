@@ -112,7 +112,8 @@ namespace WindowPlugins.GUITVSeries
                 // check if there is any user ratings
                 if (node.SelectSingleNode("/Data/Error") != null)
                 {
-                    MPTVSeriesLog.Write("User Ratings: " + node.SelectSingleNode("/Data/Error").InnerText, MPTVSeriesLog.LogLevel.Debug);
+                    // The server error text can echo account-scoped request data; do not log it verbatim.
+                    MPTVSeriesLog.Write( "User Ratings: <response error redacted>", MPTVSeriesLog.LogLevel.Debug );
                     return;
                 }
 
