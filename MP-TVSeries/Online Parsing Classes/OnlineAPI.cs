@@ -506,7 +506,8 @@ namespace WindowPlugins.GUITVSeries.Online_Parsing_Classes
                         catch ( XmlException e )
                         {
                             // Most likely bad xml formatting, tvdb does not use CDATA structures so good luck.
-                            MPTVSeriesLog.Write( "Xml parsing of " + sUrl + " failed (line " + e.LineNumber + " - " + e.Message + ")" );
+                            // Request URLs carry API keys and the user's account identifier; never log them verbatim.
+                            MPTVSeriesLog.Write( "Xml parsing of <redacted URL> failed (line " + e.LineNumber + " - " + e.Message + ")" );
                         }
                     }
                 }
@@ -516,7 +517,9 @@ namespace WindowPlugins.GUITVSeries.Online_Parsing_Classes
 
         static Stream RetrieveData( String aUrl )
         {
-            MPTVSeriesLog.Write( $"Retrieving Data from '{aUrl}'", MPTVSeriesLog.LogLevel.Debug );
+            // Request URLs carry API keys and the user's online account identifier.
+            // Never write them as clear text to the log file.
+            MPTVSeriesLog.Write( "Retrieving Data from '<redacted URL>'", MPTVSeriesLog.LogLevel.Debug );
             if ( aUrl == null || aUrl.Length < 1 || aUrl[0] == '/' )
             {
                 // this happens if no active mirror is set
@@ -547,7 +550,7 @@ namespace WindowPlugins.GUITVSeries.Online_Parsing_Classes
             }
             catch ( Exception e )
             {
-                MPTVSeriesLog.Write( $"Unable to connect to '{aUrl}'. Error = '{e.Message}'" );
+                MPTVSeriesLog.Write( $"Unable to connect to '<redacted URL>'. Error = '{e.Message}'" );
             }
             finally
             {
