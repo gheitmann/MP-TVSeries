@@ -5,13 +5,13 @@
     4,
     6,
     0,
-    0
+    1
   ],
   "author": "ltfearme",
   "homepage": "https://github.com/damienhaynes/mptvseries",
   "forum_page": "https://forum.team-mediaportal.com/forums/my-tvseries.162/",
   "description": "MP-TVSeries is a popular TV Series plug-in for MediaPortal. It focuses on managing the user's TV Series library with minimal user interaction, allowing for a more user friendly and ease of use experience. The MP-TVSeries plugin will scan your hard drive (including network and removable drives) for video files, it then analyzes them by their path structures to determine if they are TV Shows. If the file(s) are recognized then the plugin will go online and retrieve information about them. You can then browse, manage and play your episodes from inside MediaPortal in a nice graphical layout.",
-  "release_date": "2026-12-25T00:00:00",
+  "release_date": "2027-01-01T00:00:00",
   "files": [
     {
       "local": "packaging/payload/MP-TVSeries.dll",
