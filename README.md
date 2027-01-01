@@ -1,5 +1,13 @@
 # MP-TVSeries for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/damienhaynes/mptvseries
+- Original author(s): ltfearme and the MP-TVSeries contributors
+- Licence: GNU GPL v3.0 (see LICENSE in this repository).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 MP-TVSeries is the TV series plug-in for MediaPortal: it watches series folders,
 matches episodes against TheTVDB, downloads banners, fanart and episode images
 and presents the collection in a cover-flow / widebanner interface with watched
